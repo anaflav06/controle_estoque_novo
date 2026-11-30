@@ -7,7 +7,7 @@
           "material": "Caixa Pequena",
           "unidade": "unid",
           "minimo": 10,
-          "saldo": 102,
+          "saldo": 100,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -159,6 +159,14 @@
               "tipo": "AJUSTE",
               "saldo_anterior": 104,
               "saldo_novo": 102,
+              "diferenca": -2
+            },
+            {
+              "data_hora": "30/11/2026 12:51:42",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 102,
+              "saldo_novo": 100,
               "diferenca": -2
             }
           ]
@@ -371,7 +379,7 @@
           "material": "Cangurus",
           "unidade": "caixa",
           "minimo": 1,
-          "saldo": 1,
+          "saldo": 0,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -404,6 +412,14 @@
               "saldo_anterior": 0,
               "saldo_novo": 1,
               "diferenca": 1
+            },
+            {
+              "data_hora": "30/11/2026 12:51:42",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 1,
+              "saldo_novo": 0,
+              "diferenca": -1
             }
           ]
         },
@@ -461,7 +477,7 @@
           "material": "Lacre",
           "unidade": "pacote",
           "minimo": 1,
-          "saldo": 1,
+          "saldo": 0,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -502,6 +518,14 @@
               "saldo_anterior": 2,
               "saldo_novo": 1,
               "diferenca": -1
+            },
+            {
+              "data_hora": "30/11/2026 12:51:42",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 1,
+              "saldo_novo": 0,
+              "diferenca": -1
             }
           ]
         },
@@ -510,7 +534,7 @@
           "material": "Fita Durex Azul",
           "unidade": "unid",
           "minimo": 10,
-          "saldo": 11,
+          "saldo": 8,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -687,6 +711,14 @@
               "saldo_anterior": 13,
               "saldo_novo": 11,
               "diferenca": -2
+            },
+            {
+              "data_hora": "30/11/2026 12:51:42",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 11,
+              "saldo_novo": 8,
+              "diferenca": -3
             }
           ]
         },
@@ -695,7 +727,7 @@
           "material": "Fita Durex Transparente",
           "unidade": "unid",
           "minimo": 10,
-          "saldo": 8,
+          "saldo": 9,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -848,6 +880,14 @@
               "saldo_anterior": 11,
               "saldo_novo": 8,
               "diferenca": -3
+            },
+            {
+              "data_hora": "30/11/2026 12:51:42",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 8,
+              "saldo_novo": 9,
+              "diferenca": 1
             }
           ]
         },
@@ -1669,7 +1709,7 @@
           "material": "Toner / Tinta de Impressora",
           "unidade": "unid",
           "minimo": 1,
-          "saldo": 0,
+          "saldo": 1,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -1766,6 +1806,14 @@
               "saldo_anterior": 1,
               "saldo_novo": 0,
               "diferenca": -1
+            },
+            {
+              "data_hora": "30/11/2026 12:51:42",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 0,
+              "saldo_novo": 1,
+              "diferenca": 1
             }
           ]
         },
@@ -2199,7 +2247,7 @@
           "material": "Copos Descartáveis",
           "unidade": "pacote",
           "minimo": 2,
-          "saldo": 1,
+          "saldo": 0,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -2287,6 +2335,14 @@
               "tipo": "AJUSTE",
               "saldo_anterior": 2,
               "saldo_novo": 1,
+              "diferenca": -1
+            },
+            {
+              "data_hora": "30/11/2026 12:51:42",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 1,
+              "saldo_novo": 0,
               "diferenca": -1
             }
           ]
@@ -2557,7 +2613,7 @@
           "material": "Papel Higiênico",
           "unidade": "pacote",
           "minimo": 2,
-          "saldo": 1,
+          "saldo": 2,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -2685,6 +2741,14 @@
               "tipo": "AJUSTE",
               "saldo_anterior": 0,
               "saldo_novo": 1,
+              "diferenca": 1
+            },
+            {
+              "data_hora": "30/11/2026 12:51:42",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 1,
+              "saldo_novo": 2,
               "diferenca": 1
             }
           ]
@@ -3040,7 +3104,7 @@
           ]
         }
       ],
-      "ultima_atualizacao": "24/11/2026 11:57"
+      "ultima_atualizacao": "30/11/2026 12:51"
     },
     "CPQ08": {
       "itens": [
