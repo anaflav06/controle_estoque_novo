@@ -379,7 +379,7 @@
           "material": "Cangurus",
           "unidade": "caixa",
           "minimo": 1,
-          "saldo": 0,
+          "saldo": 1,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -420,6 +420,14 @@
               "saldo_anterior": 1,
               "saldo_novo": 0,
               "diferenca": -1
+            },
+            {
+              "data_hora": "01/12/2026 11:58:32",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 0,
+              "saldo_novo": 1,
+              "diferenca": 1
             }
           ]
         },
@@ -477,7 +485,7 @@
           "material": "Lacre",
           "unidade": "pacote",
           "minimo": 1,
-          "saldo": 0,
+          "saldo": 2,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -526,6 +534,14 @@
               "saldo_anterior": 1,
               "saldo_novo": 0,
               "diferenca": -1
+            },
+            {
+              "data_hora": "01/12/2026 11:58:32",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 0,
+              "saldo_novo": 2,
+              "diferenca": 2
             }
           ]
         },
@@ -534,7 +550,7 @@
           "material": "Fita Durex Azul",
           "unidade": "unid",
           "minimo": 10,
-          "saldo": 8,
+          "saldo": 14,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -719,6 +735,14 @@
               "saldo_anterior": 11,
               "saldo_novo": 8,
               "diferenca": -3
+            },
+            {
+              "data_hora": "01/12/2026 11:58:32",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 8,
+              "saldo_novo": 14,
+              "diferenca": 6
             }
           ]
         },
@@ -727,7 +751,7 @@
           "material": "Fita Durex Transparente",
           "unidade": "unid",
           "minimo": 10,
-          "saldo": 9,
+          "saldo": 10,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -887,6 +911,14 @@
               "tipo": "AJUSTE",
               "saldo_anterior": 8,
               "saldo_novo": 9,
+              "diferenca": 1
+            },
+            {
+              "data_hora": "01/12/2026 11:58:32",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 9,
+              "saldo_novo": 10,
               "diferenca": 1
             }
           ]
@@ -1580,7 +1612,7 @@
           "material": "Sulfite",
           "unidade": "unid",
           "minimo": 5,
-          "saldo": 4,
+          "saldo": 5,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -1701,6 +1733,14 @@
               "saldo_anterior": 5,
               "saldo_novo": 4,
               "diferenca": -1
+            },
+            {
+              "data_hora": "01/12/2026 11:58:32",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 4,
+              "saldo_novo": 5,
+              "diferenca": 1
             }
           ]
         },
@@ -2247,7 +2287,7 @@
           "material": "Copos Descartáveis",
           "unidade": "pacote",
           "minimo": 2,
-          "saldo": 0,
+          "saldo": 2,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -2344,6 +2384,14 @@
               "saldo_anterior": 1,
               "saldo_novo": 0,
               "diferenca": -1
+            },
+            {
+              "data_hora": "01/12/2026 11:58:32",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 0,
+              "saldo_novo": 2,
+              "diferenca": 2
             }
           ]
         },
@@ -3104,7 +3152,7 @@
           ]
         }
       ],
-      "ultima_atualizacao": "30/11/2026 12:51"
+      "ultima_atualizacao": "01/12/2026 11:58"
     },
     "CPQ08": {
       "itens": [
