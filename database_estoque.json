@@ -1116,7 +1116,7 @@
           "material": "Etiqueta Expresso",
           "unidade": "bloco",
           "minimo": 1,
-          "saldo": 1,
+          "saldo": 0,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -1220,6 +1220,14 @@
               "tipo": "AJUSTE",
               "saldo_anterior": 2,
               "saldo_novo": 1,
+              "diferenca": -1
+            },
+            {
+              "data_hora": "02/12/2026 18:00:19",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 1,
+              "saldo_novo": 0,
               "diferenca": -1
             }
           ]
@@ -3152,7 +3160,7 @@
           ]
         }
       ],
-      "ultima_atualizacao": "01/12/2026 11:58"
+      "ultima_atualizacao": "02/12/2026 18:00"
     },
     "CPQ08": {
       "itens": [
