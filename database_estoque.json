@@ -550,7 +550,7 @@
           "material": "Fita Durex Azul",
           "unidade": "unid",
           "minimo": 10,
-          "saldo": 14,
+          "saldo": 13,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -743,6 +743,14 @@
               "saldo_anterior": 8,
               "saldo_novo": 14,
               "diferenca": 6
+            },
+            {
+              "data_hora": "03/12/2026 12:30:19",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 14,
+              "saldo_novo": 13,
+              "diferenca": -1
             }
           ]
         },
@@ -1116,7 +1124,7 @@
           "material": "Etiqueta Expresso",
           "unidade": "bloco",
           "minimo": 1,
-          "saldo": 0,
+          "saldo": 9,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -1229,6 +1237,14 @@
               "saldo_anterior": 1,
               "saldo_novo": 0,
               "diferenca": -1
+            },
+            {
+              "data_hora": "03/12/2026 12:30:19",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 0,
+              "saldo_novo": 9,
+              "diferenca": 9
             }
           ]
         },
@@ -3168,7 +3184,7 @@
           ]
         }
       ],
-      "ultima_atualizacao": "02/12/2026 18:00"
+      "ultima_atualizacao": "03/12/2026 12:30"
     },
     "CPQ08": {
       "itens": [
