@@ -105,6 +105,7 @@ CONFIG_ESTOQUE = {
         "Detergente": (2, "unid"),
         "Multiuso": (1, "unid"),
         "Papel Higiênico": (2, "pacote"),
+        "Papel Higiênico — Rolo Grande": (4, "unid"),
         "Papel Toalha": (2, "pacote"),
         "Sabão em Pó": (1, "unid"),
         "Saco para Lixeira Pequeno": (1, "pacote"),
@@ -139,6 +140,15 @@ def aplicar_config_estoque(db):
                 "categoria": "ITENS GDS — COPA / LIMPEZA",
                 "material": "Desinfetante",
                 "minimo": 1,
+                "unidade": "unid",
+                "saldo": 0
+            })
+
+        if unidade == "CPQ08" and "Papel Higiênico — Rolo Grande" not in materiais_existentes:
+            itens_unidade.append({
+                "categoria": "ITENS GDS — COPA / LIMPEZA",
+                "material": "Papel Higiênico — Rolo Grande",
+                "minimo": 4,
                 "unidade": "unid",
                 "saldo": 0
             })
