@@ -7,7 +7,7 @@
           "material": "Caixa Pequena",
           "unidade": "unid",
           "minimo": 10,
-          "saldo": 100,
+          "saldo": 96,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -168,6 +168,14 @@
               "saldo_anterior": 102,
               "saldo_novo": 100,
               "diferenca": -2
+            },
+            {
+              "data_hora": "08/12/2026 18:51:07",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 100,
+              "saldo_novo": 96,
+              "diferenca": -4
             }
           ]
         },
@@ -258,7 +266,7 @@
           "material": "Envelope Azul/Flyer",
           "unidade": "unid",
           "minimo": 20,
-          "saldo": 230,
+          "saldo": 229,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -371,6 +379,14 @@
               "saldo_anterior": 232,
               "saldo_novo": 230,
               "diferenca": -2
+            },
+            {
+              "data_hora": "08/12/2026 18:51:07",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 230,
+              "saldo_novo": 229,
+              "diferenca": -1
             }
           ]
         },
@@ -379,7 +395,7 @@
           "material": "Cangurus",
           "unidade": "caixa",
           "minimo": 1,
-          "saldo": 1,
+          "saldo": 2,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -427,6 +443,14 @@
               "tipo": "AJUSTE",
               "saldo_anterior": 0,
               "saldo_novo": 1,
+              "diferenca": 1
+            },
+            {
+              "data_hora": "08/12/2026 18:51:07",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 1,
+              "saldo_novo": 2,
               "diferenca": 1
             }
           ]
@@ -550,7 +574,7 @@
           "material": "Fita Durex Azul",
           "unidade": "unid",
           "minimo": 10,
-          "saldo": 13,
+          "saldo": 10,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -751,6 +775,14 @@
               "saldo_anterior": 14,
               "saldo_novo": 13,
               "diferenca": -1
+            },
+            {
+              "data_hora": "08/12/2026 18:51:07",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 13,
+              "saldo_novo": 10,
+              "diferenca": -3
             }
           ]
         },
@@ -759,7 +791,7 @@
           "material": "Fita Durex Transparente",
           "unidade": "unid",
           "minimo": 10,
-          "saldo": 10,
+          "saldo": 7,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -928,6 +960,14 @@
               "saldo_anterior": 9,
               "saldo_novo": 10,
               "diferenca": 1
+            },
+            {
+              "data_hora": "08/12/2026 18:51:07",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 10,
+              "saldo_novo": 7,
+              "diferenca": -3
             }
           ]
         },
@@ -1319,7 +1359,7 @@
           "material": "Etiqueta Zebra",
           "unidade": "unid",
           "minimo": 5,
-          "saldo": 6,
+          "saldo": 5,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -1400,6 +1440,14 @@
               "saldo_anterior": 4,
               "saldo_novo": 6,
               "diferenca": 2
+            },
+            {
+              "data_hora": "08/12/2026 18:51:07",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 6,
+              "saldo_novo": 5,
+              "diferenca": -1
             }
           ]
         },
@@ -1636,7 +1684,7 @@
           "material": "Sulfite",
           "unidade": "unid",
           "minimo": 5,
-          "saldo": 5,
+          "saldo": 4,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -1765,6 +1813,14 @@
               "saldo_anterior": 4,
               "saldo_novo": 5,
               "diferenca": 1
+            },
+            {
+              "data_hora": "08/12/2026 18:51:07",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 5,
+              "saldo_novo": 4,
+              "diferenca": -1
             }
           ]
         },
@@ -2311,7 +2367,7 @@
           "material": "Copos Descartáveis",
           "unidade": "pacote",
           "minimo": 2,
-          "saldo": 2,
+          "saldo": 3,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -2416,6 +2472,14 @@
               "saldo_anterior": 0,
               "saldo_novo": 2,
               "diferenca": 2
+            },
+            {
+              "data_hora": "08/12/2026 18:51:07",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 2,
+              "saldo_novo": 3,
+              "diferenca": 1
             }
           ]
         },
@@ -2838,7 +2902,7 @@
           "material": "Papel Toalha",
           "unidade": "pacote",
           "minimo": 2,
-          "saldo": 2,
+          "saldo": 1,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -2975,6 +3039,14 @@
               "saldo_anterior": 1,
               "saldo_novo": 2,
               "diferenca": 1
+            },
+            {
+              "data_hora": "08/12/2026 18:51:07",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 2,
+              "saldo_novo": 1,
+              "diferenca": -1
             }
           ]
         },
@@ -3184,7 +3256,7 @@
           ]
         }
       ],
-      "ultima_atualizacao": "03/12/2026 12:30"
+      "ultima_atualizacao": "08/12/2026 18:51"
     },
     "CPQ08": {
       "itens": [
@@ -6120,6 +6192,13 @@
               "diferenca": 1
             }
           ]
+        },
+        {
+          "categoria": "ITENS GDS — COPA / LIMPEZA",
+          "material": "Papel Higiênico — Rolo Grande",
+          "minimo": 4,
+          "unidade": "unid",
+          "saldo": 0
         }
       ],
       "ultima_atualizacao": "03/12/2026 11:08"
