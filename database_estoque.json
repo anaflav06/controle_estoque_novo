@@ -3929,7 +3929,7 @@
           "material": "Fita Durex Transparente",
           "unidade": "caixa",
           "minimo": 2,
-          "saldo": 8,
+          "saldo": 4,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -4010,6 +4010,14 @@
               "saldo_anterior": 6,
               "saldo_novo": 8,
               "diferenca": 2
+            },
+            {
+              "data_hora": "11/12/2026 12:02:44",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 8,
+              "saldo_novo": 4,
+              "diferenca": -4
             }
           ]
         },
@@ -4583,7 +4591,7 @@
           "material": "Toner / Tinta de Impressora",
           "unidade": "unid",
           "minimo": 1,
-          "saldo": 0,
+          "saldo": 1,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -4608,6 +4616,14 @@
               "saldo_anterior": 1,
               "saldo_novo": 0,
               "diferenca": -1
+            },
+            {
+              "data_hora": "11/12/2026 12:02:44",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 0,
+              "saldo_novo": 1,
+              "diferenca": 1
             }
           ]
         },
@@ -5672,7 +5688,7 @@
           "material": "Papel Toalha",
           "unidade": "pacote",
           "minimo": 2,
-          "saldo": 2,
+          "saldo": 0,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -5865,6 +5881,14 @@
               "saldo_anterior": 0,
               "saldo_novo": 2,
               "diferenca": 2
+            },
+            {
+              "data_hora": "11/12/2026 12:02:44",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 2,
+              "saldo_novo": 0,
+              "diferenca": -2
             }
           ]
         },
@@ -6225,7 +6249,7 @@
           "saldo": 0
         }
       ],
-      "ultima_atualizacao": "03/12/2026 11:08"
+      "ultima_atualizacao": "11/12/2026 12:02"
     }
   }
 }
