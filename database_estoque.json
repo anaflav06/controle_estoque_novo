@@ -6246,10 +6246,20 @@
           "material": "Papel Higiênico — Rolo Grande",
           "minimo": 4,
           "unidade": "unid",
-          "saldo": 0
+          "saldo": 5,
+          "historico": [
+            {
+              "data_hora": "11/12/2026 12:03:05",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 0,
+              "saldo_novo": 5,
+              "diferenca": 5
+            }
+          ]
         }
       ],
-      "ultima_atualizacao": "11/12/2026 12:02"
+      "ultima_atualizacao": "11/12/2026 12:03"
     }
   }
 }
