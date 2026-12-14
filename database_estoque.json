@@ -3470,7 +3470,7 @@
           "material": "Filme Stretch",
           "unidade": "unid",
           "minimo": 40,
-          "saldo": 315,
+          "saldo": 280,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -3719,6 +3719,14 @@
               "saldo_anterior": 211,
               "saldo_novo": 315,
               "diferenca": 104
+            },
+            {
+              "data_hora": "14/12/2026 18:39:46",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 315,
+              "saldo_novo": 280,
+              "diferenca": -35
             }
           ]
         },
@@ -4322,7 +4330,7 @@
           "material": "Ribbon Zebra",
           "unidade": "unid",
           "minimo": 10,
-          "saldo": 380,
+          "saldo": 349,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -4387,6 +4395,14 @@
               "saldo_anterior": 388,
               "saldo_novo": 380,
               "diferenca": -8
+            },
+            {
+              "data_hora": "14/12/2026 18:39:46",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 380,
+              "saldo_novo": 349,
+              "diferenca": -31
             }
           ]
         },
@@ -4765,7 +4781,7 @@
           "material": "Estilete",
           "unidade": "unid",
           "minimo": 5,
-          "saldo": 5,
+          "saldo": 0,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -4830,6 +4846,14 @@
               "saldo_anterior": 2,
               "saldo_novo": 5,
               "diferenca": 3
+            },
+            {
+              "data_hora": "14/12/2026 18:39:46",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 5,
+              "saldo_novo": 0,
+              "diferenca": -5
             }
           ]
         },
@@ -4871,7 +4895,7 @@
           "material": "Açúcar",
           "unidade": "unid",
           "minimo": 1,
-          "saldo": 1,
+          "saldo": 0,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -4984,6 +5008,14 @@
               "saldo_anterior": 0,
               "saldo_novo": 1,
               "diferenca": 1
+            },
+            {
+              "data_hora": "14/12/2026 18:39:46",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 1,
+              "saldo_novo": 0,
+              "diferenca": -1
             }
           ]
         },
@@ -4992,7 +5024,7 @@
           "material": "Café",
           "unidade": "unid",
           "minimo": 1,
-          "saldo": 1,
+          "saldo": 0,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -5097,6 +5129,14 @@
               "saldo_anterior": 0,
               "saldo_novo": 1,
               "diferenca": 1
+            },
+            {
+              "data_hora": "14/12/2026 18:39:46",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 1,
+              "saldo_novo": 0,
+              "diferenca": -1
             }
           ]
         },
@@ -5105,7 +5145,7 @@
           "material": "Copos Descartáveis",
           "unidade": "pacote",
           "minimo": 2,
-          "saldo": 2,
+          "saldo": 0,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -5234,6 +5274,14 @@
               "saldo_anterior": 1,
               "saldo_novo": 2,
               "diferenca": 1
+            },
+            {
+              "data_hora": "14/12/2026 18:39:46",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 2,
+              "saldo_novo": 0,
+              "diferenca": -2
             }
           ]
         },
@@ -6259,7 +6307,7 @@
           ]
         }
       ],
-      "ultima_atualizacao": "11/12/2026 12:03"
+      "ultima_atualizacao": "14/12/2026 18:39"
     }
   }
 }
