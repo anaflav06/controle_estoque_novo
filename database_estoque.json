@@ -7,7 +7,7 @@
           "material": "Caixa Pequena",
           "unidade": "unid",
           "minimo": 10,
-          "saldo": 96,
+          "saldo": 93,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -176,6 +176,14 @@
               "saldo_anterior": 100,
               "saldo_novo": 96,
               "diferenca": -4
+            },
+            {
+              "data_hora": "15/12/2026 12:50:02",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 96,
+              "saldo_novo": 93,
+              "diferenca": -3
             }
           ]
         },
@@ -574,7 +582,7 @@
           "material": "Fita Durex Azul",
           "unidade": "unid",
           "minimo": 10,
-          "saldo": 10,
+          "saldo": 8,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -783,6 +791,14 @@
               "saldo_anterior": 13,
               "saldo_novo": 10,
               "diferenca": -3
+            },
+            {
+              "data_hora": "15/12/2026 12:50:02",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 10,
+              "saldo_novo": 8,
+              "diferenca": -2
             }
           ]
         },
@@ -791,7 +807,7 @@
           "material": "Fita Durex Transparente",
           "unidade": "unid",
           "minimo": 10,
-          "saldo": 10,
+          "saldo": 5,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -976,6 +992,14 @@
               "saldo_anterior": 7,
               "saldo_novo": 10,
               "diferenca": 3
+            },
+            {
+              "data_hora": "15/12/2026 12:50:02",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 10,
+              "saldo_novo": 5,
+              "diferenca": -5
             }
           ]
         },
@@ -1464,7 +1488,7 @@
           "material": "Ribbon Zebra",
           "unidade": "unid",
           "minimo": 5,
-          "saldo": 27,
+          "saldo": 26,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -1528,6 +1552,14 @@
               "tipo": "AJUSTE",
               "saldo_anterior": 28,
               "saldo_novo": 27,
+              "diferenca": -1
+            },
+            {
+              "data_hora": "15/12/2026 12:50:02",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 27,
+              "saldo_novo": 26,
               "diferenca": -1
             }
           ]
@@ -1692,7 +1724,7 @@
           "material": "Sulfite",
           "unidade": "unid",
           "minimo": 5,
-          "saldo": 5,
+          "saldo": 4,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -1837,6 +1869,14 @@
               "saldo_anterior": 4,
               "saldo_novo": 5,
               "diferenca": 1
+            },
+            {
+              "data_hora": "15/12/2026 12:50:02",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 5,
+              "saldo_novo": 4,
+              "diferenca": -1
             }
           ]
         },
@@ -1845,7 +1885,7 @@
           "material": "Toner / Tinta de Impressora",
           "unidade": "unid",
           "minimo": 1,
-          "saldo": 1,
+          "saldo": 0,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -1950,6 +1990,14 @@
               "saldo_anterior": 0,
               "saldo_novo": 1,
               "diferenca": 1
+            },
+            {
+              "data_hora": "15/12/2026 12:50:02",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 1,
+              "saldo_novo": 0,
+              "diferenca": -1
             }
           ]
         },
@@ -1958,7 +2006,7 @@
           "material": "Caixa de Arquivo de Papelão",
           "unidade": "unid",
           "minimo": 5,
-          "saldo": 12,
+          "saldo": 11,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -2039,6 +2087,14 @@
               "saldo_anterior": 14,
               "saldo_novo": 12,
               "diferenca": -2
+            },
+            {
+              "data_hora": "15/12/2026 12:50:02",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 12,
+              "saldo_novo": 11,
+              "diferenca": -1
             }
           ]
         },
@@ -3280,7 +3336,7 @@
           ]
         }
       ],
-      "ultima_atualizacao": "09/12/2026 12:14"
+      "ultima_atualizacao": "15/12/2026 12:50"
     },
     "CPQ08": {
       "itens": [
