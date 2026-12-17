@@ -3526,7 +3526,7 @@
           "material": "Filme Stretch",
           "unidade": "unid",
           "minimo": 40,
-          "saldo": 280,
+          "saldo": 272,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -3783,6 +3783,14 @@
               "saldo_anterior": 315,
               "saldo_novo": 280,
               "diferenca": -35
+            },
+            {
+              "data_hora": "17/12/2026 11:19:03",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 280,
+              "saldo_novo": 272,
+              "diferenca": -8
             }
           ]
         },
@@ -4837,7 +4845,7 @@
           "material": "Estilete",
           "unidade": "unid",
           "minimo": 5,
-          "saldo": 0,
+          "saldo": 11,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -4910,6 +4918,14 @@
               "saldo_anterior": 5,
               "saldo_novo": 0,
               "diferenca": -5
+            },
+            {
+              "data_hora": "17/12/2026 11:19:03",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 0,
+              "saldo_novo": 11,
+              "diferenca": 11
             }
           ]
         },
@@ -6403,7 +6419,7 @@
           ]
         }
       ],
-      "ultima_atualizacao": "16/12/2026 11:57"
+      "ultima_atualizacao": "17/12/2026 11:19"
     }
   }
 }
