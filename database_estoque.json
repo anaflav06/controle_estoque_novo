@@ -4001,7 +4001,7 @@
           "material": "Fita Durex Transparente",
           "unidade": "caixa",
           "minimo": 2,
-          "saldo": 4,
+          "saldo": 3,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -4090,6 +4090,14 @@
               "saldo_anterior": 8,
               "saldo_novo": 4,
               "diferenca": -4
+            },
+            {
+              "data_hora": "17/12/2026 11:19:34",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 4,
+              "saldo_novo": 3,
+              "diferenca": -1
             }
           ]
         },
