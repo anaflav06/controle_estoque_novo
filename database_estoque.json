@@ -606,7 +606,7 @@
           "material": "Fita Durex Azul",
           "unidade": "unid",
           "minimo": 10,
-          "saldo": 6,
+          "saldo": 12,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -831,6 +831,14 @@
               "saldo_anterior": 8,
               "saldo_novo": 6,
               "diferenca": -2
+            },
+            {
+              "data_hora": "22/12/2026 11:53:50",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 6,
+              "saldo_novo": 12,
+              "diferenca": 6
             }
           ]
         },
@@ -839,7 +847,7 @@
           "material": "Fita Durex Transparente",
           "unidade": "unid",
           "minimo": 10,
-          "saldo": 4,
+          "saldo": 10,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -1040,6 +1048,14 @@
               "saldo_anterior": 5,
               "saldo_novo": 4,
               "diferenca": -1
+            },
+            {
+              "data_hora": "22/12/2026 11:53:50",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 4,
+              "saldo_novo": 10,
+              "diferenca": 6
             }
           ]
         },
@@ -1772,7 +1788,7 @@
           "material": "Sulfite",
           "unidade": "unid",
           "minimo": 5,
-          "saldo": 4,
+          "saldo": 5,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -1925,6 +1941,14 @@
               "saldo_anterior": 5,
               "saldo_novo": 4,
               "diferenca": -1
+            },
+            {
+              "data_hora": "22/12/2026 11:53:50",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 4,
+              "saldo_novo": 5,
+              "diferenca": 1
             }
           ]
         },
@@ -1933,7 +1957,7 @@
           "material": "Toner / Tinta de Impressora",
           "unidade": "unid",
           "minimo": 1,
-          "saldo": 0,
+          "saldo": 1,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -2046,6 +2070,14 @@
               "saldo_anterior": 1,
               "saldo_novo": 0,
               "diferenca": -1
+            },
+            {
+              "data_hora": "22/12/2026 11:53:50",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 0,
+              "saldo_novo": 1,
+              "diferenca": 1
             }
           ]
         },
@@ -3392,7 +3424,7 @@
           ]
         }
       ],
-      "ultima_atualizacao": "21/12/2026 13:51"
+      "ultima_atualizacao": "22/12/2026 11:53"
     },
     "CPQ08": {
       "itens": [
