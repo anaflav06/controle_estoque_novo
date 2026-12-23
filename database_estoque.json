@@ -3614,7 +3614,7 @@
           "material": "Filme Stretch",
           "unidade": "unid",
           "minimo": 40,
-          "saldo": 272,
+          "saldo": 261,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -3879,6 +3879,14 @@
               "saldo_anterior": 280,
               "saldo_novo": 272,
               "diferenca": -8
+            },
+            {
+              "data_hora": "23/12/2026 18:17:20",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 272,
+              "saldo_novo": 261,
+              "diferenca": -11
             }
           ]
         },
@@ -6429,7 +6437,7 @@
           "material": "Desinfetante",
           "minimo": 1,
           "unidade": "unid",
-          "saldo": 1,
+          "saldo": 0,
           "historico": [
             {
               "data_hora": "30/09/2026 18:05:09",
@@ -6494,6 +6502,14 @@
               "saldo_anterior": 0,
               "saldo_novo": 1,
               "diferenca": 1
+            },
+            {
+              "data_hora": "23/12/2026 18:17:20",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 1,
+              "saldo_novo": 0,
+              "diferenca": -1
             }
           ]
         },
@@ -6515,7 +6531,7 @@
           ]
         }
       ],
-      "ultima_atualizacao": "17/12/2026 11:19"
+      "ultima_atualizacao": "23/12/2026 18:17"
     }
   }
 }
