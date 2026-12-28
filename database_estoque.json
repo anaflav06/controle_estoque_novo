@@ -1447,7 +1447,7 @@
           "material": "Etiqueta Zebra",
           "unidade": "unid",
           "minimo": 5,
-          "saldo": 5,
+          "saldo": 4,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -1535,6 +1535,14 @@
               "tipo": "AJUSTE",
               "saldo_anterior": 6,
               "saldo_novo": 5,
+              "diferenca": -1
+            },
+            {
+              "data_hora": "28/12/2026 12:56:45",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 5,
+              "saldo_novo": 4,
               "diferenca": -1
             }
           ]
@@ -2086,7 +2094,7 @@
           "material": "Caixa de Arquivo de Papelão",
           "unidade": "unid",
           "minimo": 5,
-          "saldo": 10,
+          "saldo": 13,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -2183,6 +2191,14 @@
               "saldo_anterior": 11,
               "saldo_novo": 10,
               "diferenca": -1
+            },
+            {
+              "data_hora": "28/12/2026 12:56:45",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 10,
+              "saldo_novo": 13,
+              "diferenca": 3
             }
           ]
         },
@@ -3424,7 +3440,7 @@
           ]
         }
       ],
-      "ultima_atualizacao": "22/12/2026 11:53"
+      "ultima_atualizacao": "28/12/2026 12:56"
     },
     "CPQ08": {
       "itens": [
