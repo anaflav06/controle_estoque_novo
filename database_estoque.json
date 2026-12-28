@@ -249,7 +249,7 @@
           "material": "Caixa de Vinho",
           "unidade": "unid",
           "minimo": 10,
-          "saldo": 16,
+          "saldo": 12,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -282,6 +282,14 @@
               "saldo_anterior": 19,
               "saldo_novo": 16,
               "diferenca": -3
+            },
+            {
+              "data_hora": "28/12/2026 13:06:12",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 16,
+              "saldo_novo": 12,
+              "diferenca": -4
             }
           ]
         },
@@ -3440,7 +3448,7 @@
           ]
         }
       ],
-      "ultima_atualizacao": "28/12/2026 12:56"
+      "ultima_atualizacao": "28/12/2026 13:06"
     },
     "CPQ08": {
       "itens": [
