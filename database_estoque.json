@@ -3614,7 +3614,7 @@
           "material": "Filme Stretch",
           "unidade": "unid",
           "minimo": 40,
-          "saldo": 261,
+          "saldo": 240,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -3887,6 +3887,14 @@
               "saldo_anterior": 272,
               "saldo_novo": 261,
               "diferenca": -11
+            },
+            {
+              "data_hora": "28/12/2026 12:51:56",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 261,
+              "saldo_novo": 240,
+              "diferenca": -21
             }
           ]
         },
@@ -4433,7 +4441,7 @@
           "material": "Etiqueta Zebra",
           "unidade": "unid",
           "minimo": 10,
-          "saldo": 330,
+          "saldo": 268,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -4490,6 +4498,14 @@
               "saldo_anterior": 210,
               "saldo_novo": 330,
               "diferenca": 120
+            },
+            {
+              "data_hora": "28/12/2026 12:51:56",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 330,
+              "saldo_novo": 268,
+              "diferenca": -62
             }
           ]
         },
@@ -4498,7 +4514,7 @@
           "material": "Ribbon Zebra",
           "unidade": "unid",
           "minimo": 10,
-          "saldo": 349,
+          "saldo": 330,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -4571,6 +4587,14 @@
               "saldo_anterior": 380,
               "saldo_novo": 349,
               "diferenca": -31
+            },
+            {
+              "data_hora": "28/12/2026 12:51:56",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 349,
+              "saldo_novo": 330,
+              "diferenca": -19
             }
           ]
         },
@@ -4579,7 +4603,7 @@
           "material": "Saco Contentor Transparente",
           "unidade": "pacote",
           "minimo": 1,
-          "saldo": 4,
+          "saldo": 0,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -4620,6 +4644,14 @@
               "saldo_anterior": 1,
               "saldo_novo": 4,
               "diferenca": 3
+            },
+            {
+              "data_hora": "28/12/2026 12:51:56",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 4,
+              "saldo_novo": 0,
+              "diferenca": -4
             }
           ]
         },
@@ -5337,7 +5369,7 @@
           "material": "Copos Descartáveis",
           "unidade": "pacote",
           "minimo": 2,
-          "saldo": 2,
+          "saldo": 1,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -5482,6 +5514,14 @@
               "saldo_anterior": 0,
               "saldo_novo": 2,
               "diferenca": 2
+            },
+            {
+              "data_hora": "28/12/2026 12:51:56",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 2,
+              "saldo_novo": 1,
+              "diferenca": -1
             }
           ]
         },
@@ -5645,7 +5685,7 @@
           "material": "Detergente",
           "unidade": "unid",
           "minimo": 2,
-          "saldo": 2,
+          "saldo": 1,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -5734,6 +5774,14 @@
               "saldo_anterior": 1,
               "saldo_novo": 2,
               "diferenca": 1
+            },
+            {
+              "data_hora": "28/12/2026 12:51:56",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 2,
+              "saldo_novo": 1,
+              "diferenca": -1
             }
           ]
         },
@@ -5936,7 +5984,7 @@
           "material": "Papel Toalha",
           "unidade": "pacote",
           "minimo": 2,
-          "saldo": 4,
+          "saldo": 3,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -6145,6 +6193,14 @@
               "saldo_anterior": 0,
               "saldo_novo": 4,
               "diferenca": 4
+            },
+            {
+              "data_hora": "28/12/2026 12:51:56",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 4,
+              "saldo_novo": 3,
+              "diferenca": -1
             }
           ]
         },
@@ -6178,7 +6234,7 @@
           "material": "Saco para Lixeira Pequeno",
           "unidade": "pacote",
           "minimo": 1,
-          "saldo": 1,
+          "saldo": 0,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -6267,6 +6323,14 @@
               "saldo_anterior": 0,
               "saldo_novo": 1,
               "diferenca": 1
+            },
+            {
+              "data_hora": "28/12/2026 12:51:56",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 1,
+              "saldo_novo": 0,
+              "diferenca": -1
             }
           ]
         },
@@ -6275,7 +6339,7 @@
           "material": "Saco para Lixeira Grande",
           "unidade": "pacote",
           "minimo": 1,
-          "saldo": 1,
+          "saldo": 0,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -6364,6 +6428,14 @@
               "saldo_anterior": 0,
               "saldo_novo": 1,
               "diferenca": 1
+            },
+            {
+              "data_hora": "28/12/2026 12:51:56",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 1,
+              "saldo_novo": 0,
+              "diferenca": -1
             }
           ]
         },
@@ -6518,7 +6590,7 @@
           "material": "Papel Higiênico — Rolo Grande",
           "minimo": 4,
           "unidade": "unid",
-          "saldo": 5,
+          "saldo": 4,
           "historico": [
             {
               "data_hora": "11/12/2026 12:03:05",
@@ -6527,11 +6599,19 @@
               "saldo_anterior": 0,
               "saldo_novo": 5,
               "diferenca": 5
+            },
+            {
+              "data_hora": "28/12/2026 12:51:56",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 5,
+              "saldo_novo": 4,
+              "diferenca": -1
             }
           ]
         }
       ],
-      "ultima_atualizacao": "23/12/2026 18:17"
+      "ultima_atualizacao": "28/12/2026 12:51"
     }
   }
 }
