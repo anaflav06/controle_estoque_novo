@@ -1455,7 +1455,7 @@
           "material": "Etiqueta Zebra",
           "unidade": "unid",
           "minimo": 5,
-          "saldo": 4,
+          "saldo": 12,
           "historico": [
             {
               "data_hora": "18/08/2026 20:59:39",
@@ -1552,6 +1552,14 @@
               "saldo_anterior": 5,
               "saldo_novo": 4,
               "diferenca": -1
+            },
+            {
+              "data_hora": "29/12/2026 14:49:48",
+              "unidade": "SAO12",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 4,
+              "saldo_novo": 12,
+              "diferenca": 8
             }
           ]
         },
@@ -3448,7 +3456,7 @@
           ]
         }
       ],
-      "ultima_atualizacao": "28/12/2026 13:06"
+      "ultima_atualizacao": "29/12/2026 14:49"
     },
     "CPQ08": {
       "itens": [
