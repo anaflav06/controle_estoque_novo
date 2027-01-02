@@ -4137,7 +4137,7 @@
           "material": "Fita Durex Transparente",
           "unidade": "caixa",
           "minimo": 2,
-          "saldo": 3,
+          "saldo": 1,
           "historico": [
             {
               "data_hora": "18/08/2026 19:09:19",
@@ -4234,6 +4234,14 @@
               "saldo_anterior": 4,
               "saldo_novo": 3,
               "diferenca": -1
+            },
+            {
+              "data_hora": "02/01/2027 11:53:08",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 3,
+              "saldo_novo": 1,
+              "diferenca": -2
             }
           ]
         },
@@ -6541,7 +6549,7 @@
           "material": "Desinfetante",
           "minimo": 1,
           "unidade": "unid",
-          "saldo": 0,
+          "saldo": 1,
           "historico": [
             {
               "data_hora": "30/09/2026 18:05:09",
@@ -6614,6 +6622,14 @@
               "saldo_anterior": 1,
               "saldo_novo": 0,
               "diferenca": -1
+            },
+            {
+              "data_hora": "02/01/2027 11:53:08",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 0,
+              "saldo_novo": 1,
+              "diferenca": 1
             }
           ]
         },
@@ -6622,7 +6638,7 @@
           "material": "Papel Higiênico — Rolo Grande",
           "minimo": 4,
           "unidade": "unid",
-          "saldo": 4,
+          "saldo": 3,
           "historico": [
             {
               "data_hora": "11/12/2026 12:03:05",
@@ -6639,11 +6655,19 @@
               "saldo_anterior": 5,
               "saldo_novo": 4,
               "diferenca": -1
+            },
+            {
+              "data_hora": "02/01/2027 11:53:08",
+              "unidade": "CPQ08",
+              "tipo": "AJUSTE",
+              "saldo_anterior": 4,
+              "saldo_novo": 3,
+              "diferenca": -1
             }
           ]
         }
       ],
-      "ultima_atualizacao": "28/12/2026 12:51"
+      "ultima_atualizacao": "02/01/2027 11:53"
     }
   }
 }
